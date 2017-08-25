@@ -106,7 +106,7 @@ Absence".
 This is used to track how many times the parent has called out the Student for
 an excused absence.
 
-### Excused Absence
+### Overrides
 
 A Student who did attend for the day but forgot to Sign In or Out can be granted
 an override (and valid) attendance by clicking "Override" on their Student Page
